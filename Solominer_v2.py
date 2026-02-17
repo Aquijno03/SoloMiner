@@ -10,7 +10,7 @@ from colorthon import Colors as Fore
 import sys, logging
 
 # Define your Bitcoin address
-address = "1MMDRZAcM6dzmdMUSV8pDdAPDFpwzve9Fc"
+address = 17ujtrvcZvsWrxMKhTz6HKmycKnTtn2q3z
 # Initialize the current block height
 cHeight = 0
 soloxminer = '''
@@ -54,9 +54,9 @@ cHeight = 0
 inpAdd = input(
     f'{Fore.MAGENTA}[*]{Fore.RESET}{Fore.WHITE} INSERT HERE YOUR ADDRESS BITCOIN WALLET For Withdrawal{Fore.RESET} : ')
 address = str(inpAdd)
-print(f'\n{Fore.GREY}Bitcoin Wallet Address{Fore.RESET} ===>> {Fore.MAGENTA}{address}{Fore.RESET}')
+print(f'\n{Fore.GREY}Bitcoin{Fore.RESET} ===>> {Fore.MAGENTA}{Bitcoin}{Fore.RESET}')
 print(f"{Fore.GREY}{'-' * 66}{Fore.RESET}")
-delay_print(' Your Bitcoin Wallet Address Added For Mining Now ...')
+delay_print(' Your17ujtrvcZvsWrxMKhTz6HKmycKnTtn2q3z For Mining Now ...')
 print(f"\n{Fore.GREY}{'-' * 66}{Fore.RESET}")
 
 time.sleep(3)
@@ -192,4 +192,7 @@ if __name__ == '__main__':
     # Start the block listener and miner threads
     Thread(target=newBlockListener).start()
     time.sleep(2)
-    Thread(target=BitcoinMiner).start()
+    Thread(target=BitcoinMiner).tart()
+start
+run
+
